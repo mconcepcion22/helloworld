@@ -13,7 +13,6 @@ body {
   font-family: "raleway", Courier, monospace;
 }
 
-/* Main Navigation Bubble Boxes */
 #main-navigation {
   width: 100%;
   padding: 1.2rem 0;
@@ -53,7 +52,6 @@ body {
     inset 0 2px 4px rgba(255, 255, 255, 0.5);
 }
 
-/* Main Layout & Heading */
 .main-area {
   flex: 1;
   display: flex;
@@ -64,7 +62,7 @@ body {
 
 .content-box {
   width: 100%;
-  max-width: 900px;
+  max-width: 1000px;
   text-align: center;
 }
 
@@ -76,14 +74,13 @@ body {
   font-family: "allura", Courier, monospace;
 }
 
-/* Light Pink Times New Roman Book List Box */
 .book-list-box {
   background-color: rgba(255, 218, 233, 0.92);
   border: 2.5px solid #ff1493;
   border-radius: 16px;
   padding: 1.25rem 1.75rem;
   margin: 1.5rem auto;
-  max-width: 650px;
+  max-width: 800px;
   font-family: "Times New Roman", Times, serif;
   text-align: left;
   box-shadow: 0 6px 18px rgba(255, 20, 147, 0.14);
