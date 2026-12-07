@@ -126,4 +126,51 @@ body {
 .content-box a {
   color: #ff1493;
   font-weight: bold;
+  .book-list-box {
+  background: none;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+  margin: 1.5rem auto;
+  width: 90%;
+  max-width: 1100px;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.book-list-box ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.book-list-box li {
+  background-color: rgba(255, 218, 233, 0.92);
+  border: 2.5px solid #ff1493;
+  border-radius: 16px;
+  padding: 1.25rem 1.75rem;
+  line-height: 1.4;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  text-align: left;
+  box-shadow: 0 6px 18px rgba(255, 20, 147, 0.14);
+}
+
+.book-list-box li span {
+  flex: 1;
+  font-size: 1.15rem;
+  font-weight: bold;
+}
+
+.book-list-box li img {
+  width: 90px;
+  height: auto;
+  border-radius: 8px;
+  border: 2px solid #ff1493;
+  flex-shrink: 0;
+}
 }
