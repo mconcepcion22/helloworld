@@ -13,6 +13,7 @@ body {
   font-family: "raleway", Courier, monospace;
 }
 
+
 #main-navigation {
   width: 100%;
   padding: 1.2rem 0;
@@ -40,17 +41,18 @@ body {
   box-shadow:
     0 4px 12px rgba(255, 20, 147, 0.2),
     inset 0 2px 4px rgba(255, 255, 255, 0.95);
-  transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease, color 0.18s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, color 0.2s ease;
 }
 
 #main-navigation a:hover {
   background: linear-gradient(180deg, #ff69b4 0%, #ff1493 100%);
   color: #ffffff;
-  transform: translateY(-3px) scale(1.03);
+  transform: translateY(-3px) scale(1.04);
   box-shadow:
     0 6px 16px rgba(255, 20, 147, 0.35),
     inset 0 2px 4px rgba(255, 255, 255, 0.5);
 }
+
 
 .main-area {
   flex: 1;
@@ -70,63 +72,22 @@ body {
   text-align: center;
   font-size: clamp(3.5rem, 10vw, 7.5rem);
   line-height: 1.05;
-  margin: 0.35em 0;
+  margin: 0.25em 0;
   font-family: "allura", Courier, monospace;
-}
-
-.book-list-box {
-  background-color: rgba(255, 218, 233, 0.92);
-  border: 2.5px solid #ff1493;
-  border-radius: 16px;
-  padding: 1.5rem 2.5rem;
-  margin: 1.5rem auto;
-  width: 90%;
-  max-width: 1100px;
-  font-family: "Times New Roman", Times, serif;
-  text-align: left;
-  box-shadow: 0 6px 18px rgba(255, 20, 147, 0.14);
-}
-
-.book-list-box ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-
-.book-list-box li {
-  background-color: rgba(255, 255, 255, 0.92);
-  border: 2px solid #ff1493;
-  border-radius: 12px;
-  padding: 1rem 1.35rem;
-  line-height: 1.4;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.25rem;
-  box-shadow: 0 4px 10px rgba(255, 20, 147, 0.12);
-}
-
-.book-list-box li span {
-  flex: 1;
-  font-size: 1.1rem;
-  font-weight: bold;
-}
-
-.book-list-box li img {
-  width: 85px;
-  height: auto;
-  border-radius: 6px;
-  border: 1.5px solid #ff1493;
-  flex-shrink: 0;
 }
 
 .content-box a {
   color: #ff1493;
   font-weight: bold;
-  .book-list-box {
+  transition: color 0.2s ease;
+}
+
+.content-box a:hover {
+  color: #ff69b4;
+}
+
+
+.book-list-box {
   background: none;
   border: none;
   box-shadow: none;
@@ -158,6 +119,13 @@ body {
   gap: 1.5rem;
   text-align: left;
   box-shadow: 0 6px 18px rgba(255, 20, 147, 0.14);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.book-list-box li:hover {
+  transform: translateY(-4px);
+  background-color: #ffffff;
+  box-shadow: 0 10px 24px rgba(255, 20, 147, 0.28);
 }
 
 .book-list-box li span {
@@ -172,5 +140,4 @@ body {
   border-radius: 8px;
   border: 2px solid #ff1493;
   flex-shrink: 0;
-}
 }
